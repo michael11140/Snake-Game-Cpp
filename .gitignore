@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build
+Debug/
+Release/
+x64/
+x86/
+ipch/
+
+# Cache
+*.obj
+*.pch
+*.ilk
+*.pdb
+*.idb
+*.log
+*.tlog
+
+# Windows
+Thumbs.db
+Desktop.ini
