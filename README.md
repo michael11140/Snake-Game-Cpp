@@ -10,8 +10,7 @@
 
 ## 🎮 Game Preview
 
-（此處放遊戲截圖）
-
+![alt text](image.png)
 ---
 
 # ✨ Features
